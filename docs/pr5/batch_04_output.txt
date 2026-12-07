@@ -1,0 +1,65 @@
+
+=== batch_04 ===
+Количество строк: 3048
+Q01: Некорректная общая площадь: 1 (0.03%)
+Q02: Жилая площадь больше общей: 1 (0.03%)
+Q03: Этаж больше этажности: 247 (8.10%)
+Q04: Некорректный год постройки: 205 (6.73%)
+Q05: Некорректное состояние объекта: 0 (0.00%)
+Q06: Некорректная стоимость: 6 (0.20%)
+Q07: Неуникальный или отсутствующий ID: 0 (0.00%)
+Строк с нарушениями: 430
+Доля строк с нарушениями: 14.11%
+Строк на исключение: 8
+Строк на ручную проверку: 247
+Допущено строк: 2795
+Статус: ACCEPTED_WITH_WARNINGS
+
+=== результаты обработки ===
+батч: batch_04
+версия модели: v2
+RMSE_log: 0.4300
+MAE_rub: 2244959.1932
+P15_pct: 30.8408
+Mean_residual_rub: 1361834.4797
+error_over_15_pct: 69.1592
+baseline_RMSE: 0.4825
+improvement_pct: 10.8723
+degradation_pct: -8.3429
+median_price_sqm: 142307.6923
+invalid_pct: 14.1076
+coverage_pct: 91.6995
+total_rows: 3048.0000
+accepted_rows: 2795.0000
+excluded_rows: 8.0000
+manual_review_rows: 247.0000
+violations_Q01: 1.0000
+violations_Q02: 1.0000
+violations_Q03: 247.0000
+violations_Q04: 205.0000
+violations_Q05: 0.0000
+violations_Q06: 6.0000
+violations_Q07: 0.0000
+PSI_full_sq: 0.0613
+PSI_cafe_density_3000: 0.0665
+PSI_is_investment: 0.0160
+PSI_metro_min_walk: 0.0946
+PSI_dist_to_center: 0.0678
+check_RMSE: 1.0000
+check_MAE: 0.0000
+check_P15: 0.0000
+check_Baseline: 1.0000
+check_Degradation: 1.0000
+monitoring_status_code: 2.0000
+
+=== критерии приемки ===
+RMSE PASS
+MAE FAIL
+P15 FAIL
+Baseline PASS
+Degradation PASS
+
+статус загрузки: ACCEPTED_WITH_WARNINGS
+статус мониторинга: CRITICAL
+время обработки: 1.051 сек.
+результаты сохранены в sqlite

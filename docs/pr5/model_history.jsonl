@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-07T09:03:06.284547", "action": "ACTIVATE", "old_version": "v1", "new_version": "v2", "reason": "модель прошла критерии приемки"}
+{"timestamp": "2026-12-07T09:03:59.194542", "action": "ROLLBACK", "old_version": "v2", "new_version": "v1", "reason": "контрольная проверка механизма отката"}
+{"timestamp": "2026-12-07T09:04:13.069220", "action": "ACTIVATE", "old_version": "v1", "new_version": "v2", "reason": "модель прошла критерии приемки"}
+{"timestamp": "2026-12-07T09:56:20.494667", "action": "ACTIVATE", "old_version": "v2", "new_version": "v3", "reason": "модель прошла критерии приемки"}

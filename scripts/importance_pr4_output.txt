@@ -1,0 +1,43 @@
+=== Проверка модели ===
+Количество объектов: 3657
+Количество признаков: 23
+Прогнозы совпадают
+Исходный RMSE(log): 0.4776
+
+Расчет permutation importance...
+
+=== Важность признаков ===
+                    feature  importance_mean  importance_std
+                    full_sq         0.133301        0.004372
+          cafe_density_3000         0.042296        0.001284
+              is_investment         0.005610        0.000645
+             metro_min_walk         0.002778        0.000324
+             dist_to_center         0.002235        0.000350
+                      state         0.002066        0.000205
+                  build_age         0.001837        0.000308
+public_transport_station_km         0.001696        0.000431
+                  office_km         0.001387        0.000298
+            kindergarten_km         0.001331        0.000574
+                   kitch_sq         0.000984        0.000264
+                    park_km         0.000984        0.000238
+                   sub_area         0.000892        0.000279
+              green_zone_km         0.000796        0.000307
+              workplaces_km         0.000691        0.000304
+        shopping_centers_km         0.000654        0.000242
+                catering_km         0.000389        0.000221
+                floor_ratio         0.000381        0.000116
+                  school_km         0.000287        0.000479
+                   num_room         0.000115        0.000153
+                   material         0.000050        0.000106
+                    life_sq        -0.000200        0.000060
+              university_km        -0.000521        0.000201
+
+=== Три наиболее важных признака ===
+          feature  importance_mean  importance_std
+          full_sq         0.133301        0.004372
+cafe_density_3000         0.042296        0.001284
+    is_investment         0.005610        0.000645
+
+Результаты сохранены:
+docs/pr4/permutation_importance.csv
+figures/pr4_permutation_importance.png

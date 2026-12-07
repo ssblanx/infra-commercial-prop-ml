@@ -1,0 +1,6 @@
+,v1,v2
+RMSE,True,True
+MAE,False,True
+P15,False,True
+Baseline,True,True
+Degradation,True,True

@@ -1,0 +1,17 @@
+batch,quality_status,object_count
+batch_01,accepted,2715
+batch_01,corrected,111
+batch_01,excluded,8
+batch_01,manual_review,213
+batch_02,accepted,2661
+batch_02,corrected,101
+batch_02,excluded,18
+batch_02,manual_review,267
+batch_03,accepted,2747
+batch_03,corrected,86
+batch_03,excluded,17
+batch_03,manual_review,197
+batch_04,accepted,2618
+batch_04,corrected,177
+batch_04,excluded,8
+batch_04,manual_review,245

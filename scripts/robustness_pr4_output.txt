@@ -1,0 +1,82 @@
+=== Исходные метрики ===
+RMSE_log: 0.4776
+MAE_rub: 2084346.2845
+P15_pct: 34.1263
+
+=== Эксперимент: noise ===
+
+Уровень воздействия: 5%
+RMSE_log: 0.4807
+MAE_rub: 2104985.0578
+P15_pct: 33.5466
+RMSE_std: 0.0007
+RMSE_degradation_pct: 0.6452
+
+Уровень воздействия: 10%
+RMSE_log: 0.4874
+MAE_rub: 2147142.0742
+P15_pct: 33.2841
+RMSE_std: 0.0017
+RMSE_degradation_pct: 2.0530
+
+Уровень воздействия: 20%
+RMSE_log: 0.5067
+MAE_rub: 2257577.1114
+P15_pct: 32.2806
+RMSE_std: 0.0031
+RMSE_degradation_pct: 6.0876
+
+Уровень воздействия: 30%
+RMSE_log: 0.5371
+MAE_rub: 2427336.0999
+P15_pct: 30.5770
+RMSE_std: 0.0035
+RMSE_degradation_pct: 12.4560
+
+=== Эксперимент: missing ===
+
+Уровень воздействия: 5%
+RMSE_log: 0.4858
+MAE_rub: 2160594.9720
+P15_pct: 32.7317
+RMSE_std: 0.0012
+RMSE_degradation_pct: 1.7153
+
+Уровень воздействия: 10%
+RMSE_log: 0.4936
+MAE_rub: 2233648.1097
+P15_pct: 31.4219
+RMSE_std: 0.0012
+RMSE_degradation_pct: 3.3370
+
+Уровень воздействия: 20%
+RMSE_log: 0.5083
+MAE_rub: 2365974.9395
+P15_pct: 30.1695
+RMSE_std: 0.0036
+RMSE_degradation_pct: 6.4288
+
+Уровень воздействия: 30%
+RMSE_log: 0.5250
+MAE_rub: 2496618.8042
+P15_pct: 28.6191
+RMSE_std: 0.0036
+RMSE_degradation_pct: 9.9146
+
+=== Итоговая таблица ===
+experiment  level_pct  RMSE_log      MAE_rub  P15_pct  RMSE_std  RMSE_degradation_pct
+     noise        0.0    0.4776 2084346.2845  34.1263    0.0000                0.0000
+     noise        5.0    0.4807 2104985.0578  33.5466    0.0007                0.6452
+     noise       10.0    0.4874 2147142.0742  33.2841    0.0017                2.0530
+     noise       20.0    0.5067 2257577.1114  32.2806    0.0031                6.0876
+     noise       30.0    0.5371 2427336.0999  30.5770    0.0035               12.4560
+   missing        0.0    0.4776 2084346.2845  34.1263    0.0000                0.0000
+   missing        5.0    0.4858 2160594.9720  32.7317    0.0012                1.7153
+   missing       10.0    0.4936 2233648.1097  31.4219    0.0012                3.3370
+   missing       20.0    0.5083 2365974.9395  30.1695    0.0036                6.4288
+   missing       30.0    0.5250 2496618.8042  28.6191    0.0036                9.9146
+
+=== Результаты сохранены ===
+docs/pr4/robustness_results.csv
+figures/pr4_robustness_noise.png
+figures/pr4_robustness_missing.png

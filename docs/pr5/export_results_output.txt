@@ -1,0 +1,38 @@
+=== экспорт итоговых результатов ===
+записей истории метрик: 136
+обработанных порций: 4
+записей журнала запусков: 6
+сохраненных прогнозов: 11216
+записей о нарушениях: 1616
+
+=== итоговые показатели по порциям ===
+   batch model_version  RMSE_log      MAE_rub  P15_pct  improvement_pct  degradation_pct  invalid_pct  coverage_pct  processing_seconds
+batch_01            v1    0.4957 2084271.9910  27.9193           7.2567           3.7922      10.8960       92.7470              1.0663
+batch_02            v1    0.4639 2106507.3691  29.2180          11.0706          -2.8809      12.6682       90.6465              0.9756
+batch_03            v2    0.4537 2011729.6346  34.8394           9.6564          -3.2961       9.8457       92.9767              1.0563
+batch_04            v2    0.4300 2244959.1932  30.8408          10.8723          -8.3429      14.1076       91.6995              1.0506
+
+=== распределение статусов объектов ===
+   batch quality_status  object_count
+batch_01       accepted          2715
+batch_01      corrected           111
+batch_01       excluded             8
+batch_01  manual_review           213
+batch_02       accepted          2661
+batch_02      corrected           101
+batch_02       excluded            18
+batch_02  manual_review           267
+batch_03       accepted          2747
+batch_03      corrected            86
+batch_03       excluded            17
+batch_03  manual_review           197
+batch_04       accepted          2618
+batch_04      corrected           177
+batch_04       excluded             8
+batch_04  manual_review           245
+
+проверка целостности базы:
+ok
+
+все результаты успешно сохранены
+основная база данных не изменена

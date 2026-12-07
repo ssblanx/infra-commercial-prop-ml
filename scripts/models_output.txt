@@ -1,0 +1,279 @@
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'max_floor' 'build_year']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'max_floor' 'build_year']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'max_floor' 'build_year']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'max_floor' 'build_year']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'max_floor' 'build_year']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'max_floor' 'build_year']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'floor_ratio' 'build_age']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'max_floor' 'build_year']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'max_floor' 'build_year']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'max_floor' 'build_year']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'max_floor' 'build_year']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'max_floor' 'build_year']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.13/site-packages/sklearn/impute/_base.py:635: UserWarning: Skipping features without any observed values: ['kitch_sq' 'num_room' 'max_floor' 'build_year']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+=== модели разной природы ===
+knn (k=25)               rmse 0.4891 +- 0.0480
+дерево (глубина 5)       rmse 0.5260 +- 0.1212
+дерево (без ограничения) rmse 0.7386 +- 0.1344
+
+=== ансамбли ===
+случайный лес (300)      rmse 0.5031 +- 0.0773
+градиентный бустинг      rmse 0.4762 +- 0.0642
+
+=== глубина дерева ===
+глубина 1     train rmse 0.5611   cv rmse 0.5263
+глубина 2     train rmse 0.5372   cv rmse 0.5029
+глубина 3     train rmse 0.5183   cv rmse 0.5030
+глубина 4     train rmse 0.5087   cv rmse 0.5127
+глубина 5     train rmse 0.5002   cv rmse 0.5260
+глубина 6     train rmse 0.4923   cv rmse 0.5384
+глубина 7     train rmse 0.4824   cv rmse 0.5477
+глубина 8     train rmse 0.4693   cv rmse 0.5773
+глубина 10    train rmse 0.4406   cv rmse 0.6016
+глубина 12    train rmse 0.4098   cv rmse 0.6224
+глубина 15    train rmse 0.3626   cv rmse 0.6707
+глубина None  train rmse 0.0615   cv rmse 0.7386
+график глубины дерева сохранён
+
+=== польза новых признаков ===
+ridge (alpha=10)   новые признаки 0.4764   исходные признаки 0.4740
+бустинг            новые признаки 0.4762   исходные признаки 0.4836

@@ -1,0 +1,6 @@
+check,result
+prediction_equal,PASS
+training_equal,PASS
+metrics_equal,PASS
+model_unchanged,PASS
+pointer_unchanged,PASS

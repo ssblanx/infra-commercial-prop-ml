@@ -1,0 +1,77 @@
+=== проверка необходимости переобучения ===
+переобучение необходимо: да
+причина: нарушение критериев на двух последовательных батчах
+действующая модель: v2
+новая версия: v3
+\n=== формирование выборок ===
+исходная обучающая выборка: 14625
+объекты batch_01: 2826
+объекты batch_02: 2762
+объекты batch_03: 2833
+обучающая часть batch_04: 1956
+итоговая обучающая выборка: 25002
+новая контрольная выборка: 839
+исходная тестовая выборка: 3657
+период обучения: 2011-08-20 — 2015-05-05
+контрольный период: 2015-05-05 — 2015-06-30
+пересечения выборок отсутствуют
+
+=== параметры модели ===
+categorical_features: from_dtype
+early_stopping: auto
+interaction_cst: None
+l2_regularization: 0.0
+learning_rate: 0.05
+loss: squared_error
+max_bins: 255
+max_depth: 5
+max_features: 1.0
+max_iter: 100
+max_leaf_nodes: 31
+min_samples_leaf: 50
+monotonic_cst: None
+n_iter_no_change: 10
+quantile: None
+random_state: 42
+scoring: loss
+tol: 1e-07
+validation_fraction: 0.1
+verbose: 0
+warm_start: False
+
+=== обучение модели v3 ===
+обучение завершено
+время обучения: 1.7362 с
+
+=== сравнение моделей ===
+model_version                v2            v3
+RMSE_log           4.206000e-01  4.035000e-01
+MAE_rub            2.139600e+06  1.880183e+06
+P15_pct            3.706790e+01  4.553040e+01
+Mean_residual_rub  1.226150e+06  9.134480e+05
+error_over_15_pct  6.293210e+01  5.446960e+01
+reference_RMSE     4.692000e-01  4.673000e-01
+baseline_RMSE      4.845000e-01  4.845000e-01
+improvement_pct    1.319010e+01  1.671650e+01
+degradation_pct   -1.035100e+01 -1.363870e+01
+
+=== критерии приемки ===
+               v2    v3
+RMSE         PASS  PASS
+MAE          FAIL  PASS
+P15          FAIL  PASS
+Baseline     PASS  PASS
+Degradation  PASS  PASS
+
+=== сравнение с действующей моделью ===
+rmse_improved PASS
+mae_not_worse PASS
+p15_not_worse PASS
+
+=== итоговое решение ===
+модель v3 прошла критерии приемки
+модель рекомендована к активации
+активная модель не изменена: v2
+кандидат сохранен: model_v3.joblib
+метаданные сохранены: model_v3.json
+общее время: 4.4224 с

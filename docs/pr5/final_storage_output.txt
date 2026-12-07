@@ -1,0 +1,68 @@
+=== журнал запусков ===
+ run_id          batch                 status  total_rows  accepted_rows  seconds model_version                          message
+      1 corrupted_demo               REJECTED         100              0   0.5310            v1 батч не прошел проверку качества
+      2       batch_01 ACCEPTED_WITH_WARNINGS        3047           2826   1.0663            v1                         CRITICAL
+      3       batch_01                SKIPPED           0              0   0.0757            v1 повторная загрузка без изменений
+      4       batch_02 ACCEPTED_WITH_WARNINGS        3047           2762   0.9756            v1                         CRITICAL
+      5       batch_03 ACCEPTED_WITH_WARNINGS        3047           2833   1.0563            v2                         CRITICAL
+      6       batch_04 ACCEPTED_WITH_WARNINGS        3048           2795   1.0506            v2                         CRITICAL
+
+=== нарушения качества ===
+         batch rule                       description        action  violations
+      batch_01  Q01        Некорректная общая площадь       exclude           2
+      batch_01  Q02        Жилая площадь больше общей       exclude           2
+      batch_01  Q03             Этаж больше этажности manual_review         213
+      batch_01  Q04        Некорректный год постройки   replace_nan         145
+      batch_01  Q06            Некорректная стоимость       exclude           4
+      batch_02  Q01        Некорректная общая площадь       exclude          12
+      batch_02  Q02        Жилая площадь больше общей       exclude           4
+      batch_02  Q03             Этаж больше этажности manual_review         267
+      batch_02  Q04        Некорректный год постройки   replace_nan         143
+      batch_02  Q06            Некорректная стоимость       exclude           4
+      batch_03  Q01        Некорректная общая площадь       exclude          10
+      batch_03  Q02        Жилая площадь больше общей       exclude           4
+      batch_03  Q03             Этаж больше этажности manual_review         203
+      batch_03  Q04        Некорректный год постройки   replace_nan         116
+      batch_03  Q06            Некорректная стоимость       exclude           5
+      batch_04  Q01        Некорректная общая площадь       exclude           1
+      batch_04  Q02        Жилая площадь больше общей       exclude           1
+      batch_04  Q03             Этаж больше этажности manual_review         247
+      batch_04  Q04        Некорректный год постройки   replace_nan         205
+      batch_04  Q06            Некорректная стоимость       exclude           6
+corrupted_demo  Q01        Некорректная общая площадь       exclude           2
+corrupted_demo  Q02        Жилая площадь больше общей       exclude           2
+corrupted_demo  Q03             Этаж больше этажности manual_review           7
+corrupted_demo  Q04        Некорректный год постройки   replace_nan           6
+corrupted_demo  Q05    Некорректное состояние объекта   replace_nan           1
+corrupted_demo  Q06            Некорректная стоимость       exclude           2
+corrupted_demo  Q07 Неуникальный или отсутствующий ID  reject_batch           2
+
+=== исходные данные ===
+   batch quality_status  objects
+batch_01       accepted     2715
+batch_01      corrected      111
+batch_01       excluded        8
+batch_01  manual_review      213
+batch_02       accepted     2661
+batch_02      corrected      101
+batch_02       excluded       18
+batch_02  manual_review      267
+batch_03       accepted     2747
+batch_03      corrected       86
+batch_03       excluded       17
+batch_03  manual_review      197
+batch_04       accepted     2618
+batch_04      corrected      177
+batch_04       excluded        8
+batch_04  manual_review      245
+
+=== прогнозы ===
+   batch model_version  predictions
+batch_01            v1         2826
+batch_02            v1         2762
+batch_03            v2         2833
+batch_04            v2         2795
+
+=== проверка дубликатов ===
+количество повторяющихся id: 0
+целостность базы данных: ok

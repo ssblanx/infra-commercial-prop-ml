@@ -1,0 +1,28 @@
+
+# системные файлы
+.DS_Store
+
+# кэш python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# виртуальные окружения
+.venv/
+venv/
+.env
+
+# локальная база данных
+data/real_estate.db
+data/real_estate.db-wal
+data/real_estate.db-shm
+
+# резервные копии скриптов
+*_backup.py
+*_before_final.py
+
+# временные файлы
+*.tmp
+
+# секреты streamlit
+.streamlit/secrets.toml

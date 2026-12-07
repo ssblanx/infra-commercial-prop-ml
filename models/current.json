@@ -1,0 +1,7 @@
+{
+    "version": "v3",
+    "model_file": "model_v3.joblib",
+    "metadata_file": "model_v3.json",
+    "previous_version": "v2",
+    "activated_at": "2026-12-07T09:56:20.493847"
+}

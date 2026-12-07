@@ -1,0 +1,74 @@
+=== проверка необходимости переобучения ===
+переобучение необходимо: да
+причина: нарушение критериев на двух последовательных батчах
+
+=== формирование выборок ===
+исходная обучающая выборка: 14625
+объекты batch_01: 2826
+обучающая часть batch_02: 1933
+итоговая обучающая выборка: 19384
+новая контрольная выборка: 829
+исходная тестовая выборка: 3657
+период обучения: 2011-08-20 — 2014-10-10
+контрольный период: 2014-10-10 — 2014-11-06
+пересечения выборок отсутствуют
+
+=== параметры модели ===
+categorical_features: from_dtype
+early_stopping: auto
+interaction_cst: None
+l2_regularization: 0.0
+learning_rate: 0.05
+loss: squared_error
+max_bins: 255
+max_depth: 5
+max_features: 1.0
+max_iter: 100
+max_leaf_nodes: 31
+min_samples_leaf: 50
+monotonic_cst: None
+n_iter_no_change: 10
+quantile: None
+random_state: 42
+scoring: loss
+tol: 1e-07
+validation_fraction: 0.1
+verbose: 0
+warm_start: False
+
+=== обучение модели v2 ===
+обучение завершено
+время обучения: 1.2824 с
+
+=== сравнение моделей ===
+model_version                v1            v2
+RMSE_log           4.525000e-01  4.397000e-01
+MAE_rub            2.042459e+06  1.831720e+06
+P15_pct            3.112180e+01  4.065140e+01
+Mean_residual_rub  1.178589e+06  9.311333e+05
+error_over_15_pct  6.887820e+01  5.934860e+01
+reference_RMSE     4.776000e-01  4.692000e-01
+baseline_RMSE      5.050000e-01  5.050000e-01
+improvement_pct    1.040990e+01  1.292810e+01
+degradation_pct   -5.266900e+00 -6.275700e+00
+
+=== критерии приемки ===
+               v1    v2
+RMSE         PASS  PASS
+MAE          FAIL  PASS
+P15          FAIL  PASS
+Baseline     PASS  PASS
+Degradation  PASS  PASS
+
+=== сравнение с действующей моделью ===
+rmse_improved PASS
+mae_not_worse PASS
+p15_not_worse PASS
+
+=== итоговое решение ===
+модель v2 прошла критерии приемки
+модель рекомендована к активации
+активная модель не изменена: v1
+кандидат сохранен: model_v2.joblib
+метаданные сохранены: model_v2.json
+общее время: 2.9895 с

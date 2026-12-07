@@ -1,0 +1,75 @@
+{
+    "version": "v3",
+    "parent_version": "v2",
+    "model_type": "HistGradientBoostingRegressor",
+    "created_at": "2026-12-07T09:51:05.983264",
+    "parameters": {
+        "categorical_features": "from_dtype",
+        "early_stopping": "auto",
+        "interaction_cst": null,
+        "l2_regularization": 0.0,
+        "learning_rate": 0.05,
+        "loss": "squared_error",
+        "max_bins": 255,
+        "max_depth": 5,
+        "max_features": 1.0,
+        "max_iter": 100,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 50,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "training_rows": 25002,
+    "control_rows": 839,
+    "holdout_rows": 3657,
+    "training_seconds": 1.7361979999113828,
+    "training_sources": [
+        "train_pr3.csv",
+        "batch_01",
+        "batch_02",
+        "batch_03",
+        "batch_04_first_70_percent"
+    ],
+    "control_source": "batch_04_last_30_percent",
+    "training_start": "2011-08-20 00:00:00",
+    "training_end": "2015-05-05 00:00:00",
+    "control_start": "2015-05-05 00:00:00",
+    "control_end": "2015-06-30 00:00:00",
+    "retraining_reasons": [
+        "нарушение критериев на двух последовательных батчах"
+    ],
+    "metrics": {
+        "RMSE_log": 0.40353819856106526,
+        "MAE_rub": 1880183.3859388574,
+        "P15_pct": 45.530393325387365,
+        "Mean_residual_rub": 913447.9597613016,
+        "error_over_15_pct": 54.469606674612635,
+        "reference_RMSE": 0.4672674243956688,
+        "baseline_RMSE": 0.48453579009282216,
+        "improvement_pct": 16.716534296927843,
+        "degradation_pct": -13.638705055681232
+    },
+    "acceptance_checks": {
+        "RMSE": true,
+        "MAE": true,
+        "P15": true,
+        "Baseline": true,
+        "Degradation": true
+    },
+    "relative_checks": {
+        "rmse_improved": true,
+        "mae_not_worse": true,
+        "p15_not_worse": true
+    },
+    "approved": true,
+    "decision": "APPROVED",
+    "model_sha256": "39ee0d2b27e14eeeeb344da6cca8ff16396007d1cd289a2639a7c4e09ab68207",
+    "dataset_ids_sha256": "bac1a775b6ff4c56ddb3c1aab30ed1c8f7013bb546ce29d4a7f824b0fdd296b0"
+}
